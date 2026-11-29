@@ -76,3 +76,7 @@ GitHub then checks every day around 8:30 and 17:30 (Cyprus time) and sends a not
 ## Backwash follows the pressure
 
 The backwash task is not due by date alone. With a recent pressure reading below the limit it shows "Pressure OK". After 14 days without a pressure reading it asks you to check the gauge, after 6 weeks it asks for a backwash anyway, and at the limit it says "Backwash now". A reading well below the clean pressure shows "Low: check the baskets and the water level".
+
+## Label doses
+
+In My chemicals each product has a Label dose: copy it as the label writes it (amount, unit, per m³ of water, and how much it raises or lowers). The doses in "What to add" are worked out from it. The pH minus product starts with 500 g per 100 m³ lowers pH by 0.1. With no label dose, chlorine uses the active chlorine %, salt uses 1 kg per m³ for 1000 ppm, and pH minus falls back to a rule of thumb.
