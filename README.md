@@ -84,5 +84,5 @@ In My chemicals each product has a Label dose: copy it as the label writes it (a
 ## Step pictures, cell cleaner and swipes
 
 - Every maintenance guide has a picture for each step, and a bar that says if the pump or chlorinator must be off or on.
-- The salt cell guide has a safety step, a mixing picture and an acid calculator. Add your acid or ready-made cell cleaner in My chemicals as "Cell cleaner (acid)" and the mixing step follows its own mix.
+- The salt cell guide has a safety step, a mixing picture and an acid calculator. Add your acid or ready-made cell cleaner in My chemicals as "Cell cleaner (acid)" and the mixing step follows its own mix. For hydrochloric acid, type the strength % from the label and the mix is worked out (31% → 1 to 10, 15% → 1 to 5), rounded towards more water.
 - Swipe left or right to move between the main tabs and between the steps of a guide. Swipe right on a sub-screen to go back. The Android back button and back gesture go back inside the app. Swipes do nothing while a timer runs, or when they start on a text box.
