@@ -86,3 +86,7 @@ In My chemicals each product has a Label dose: copy it as the label writes it (a
 - Every maintenance guide has a picture for each step, and a bar that says if the pump or chlorinator must be off or on.
 - The salt cell guide has a safety step, a mixing picture and an acid calculator. Add your acid or ready-made cell cleaner in My chemicals as "Cell cleaner (acid)" and the mixing step follows its own mix. For hydrochloric acid, type the strength % from the label and the mix is worked out (31% → 1 to 10, 15% → 1 to 5), rounded towards more water.
 - Swipe left or right to move between the main tabs and between the steps of a guide. Swipe right on a sub-screen to go back. The Android back button and back gesture go back inside the app. Swipes do nothing while a timer runs, or when they start on a text box.
+
+## 3D pool (pool3d.js)
+
+The picture at the top of Today is a 3D pool made with three.js (r187, MIT licence, see LICENSE-three.js.txt): your sizes, steps, skimmers and jets, moving water with light patterns on the floor, the stone-print liner, dark marble coping, and currents from the jets. The water turns greenish when chlorine or pH is off. It runs at about 30 frames a second only while Today is on screen, shows a still picture if "Reduce motion" is on, and falls back to the flat drawing if the phone cannot show 3D. Upload pool3d.js together with index.html and sw.js.
