@@ -79,7 +79,7 @@ The backwash task is not due by date alone. With a recent pressure reading below
 
 ## Label doses
 
-In My chemicals each product has a Label dose: copy it as the label writes it (amount, unit, per m³ of water, and how much it raises or lowers). The doses in "What to add" are worked out from it. The pH minus product starts with 500 g per 100 m³ lowers pH by 0.1. With no label dose, chlorine uses the active chlorine %, salt uses 1 kg per m³ for 1000 ppm, and pH minus falls back to a rule of thumb.
+In My chemicals each product has a Label dose: copy it as the label writes it (amount, unit, per m³ of water, and how much it raises or lowers). The doses in "What to add" are worked out from it. The pH minus product starts with 500 g per 100 m³ lowers pH by 0.1, and the pH plus (sodium carbonate) with 300 g per 100 m³ raises pH by 0.1. If a product has no dose, the card shows a Set dose button. Each product has a Save button (changes are also kept as you type). With no label dose, chlorine uses the active chlorine %, salt uses 1 kg per m³ for 1000 ppm, and pH minus falls back to a rule of thumb.
 
 ## Step pictures, cell cleaner and swipes
 
