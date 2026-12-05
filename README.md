@@ -90,3 +90,7 @@ In My chemicals each product has a Label dose: copy it as the label writes it (a
 ## 3D pool (pool3d.js)
 
 The picture at the top of Today is a 3D pool made with three.js (r187, MIT licence, see LICENSE-three.js.txt): your sizes, steps, skimmers and jets, moving water with light patterns on the floor, the stone-print liner, dark marble coping, and currents from the jets. The water turns greenish when chlorine or pH is off. It runs at about 30 frames a second only while Today is on screen, shows a still picture if "Reduce motion" is on, and falls back to the flat drawing if the phone cannot show 3D. The button at the top right of the picture opens it full screen: drag to turn, pinch or scroll to zoom, double tap to reset, X or the back gesture to close. Upload pool3d.js together with index.html and sw.js.
+
+## Weekly top-up in winter
+
+If chlorine is in range but low (under 1.7 ppm) and the next test is 3 or more days away, Today shows an optional card "Top up to last the week" with the dichlor dose that brings it to the middle (about 2 ppm). It comes after any pH card, because pH should be corrected first. It does not count as a to-do and only shows in winter (in summer the salt chlorinator makes chlorine every day).
